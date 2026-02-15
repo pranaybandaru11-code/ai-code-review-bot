@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "prismjs/themes/prism-tomorrow.css";
+
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+}
+
+pre[class*="language-"] {
+  background: #111113 !important;
+  border: 1px solid #27272a !important;
+  border-radius: 8px !important;
+  font-size: 0.85rem !important;
+  margin: 8px 0 !important;
+}
